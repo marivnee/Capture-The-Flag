@@ -14,7 +14,8 @@ La plateforme doit permettre de gérer les participants, les équipes, les évé
 
 ### 2.1. Représentation du MCD
 
-<img width="1258" height="1097" alt="image" src="https://github.com/user-attachments/assets/0675e29e-1806-4177-87f0-9def2a3ed3a9" />
+<img width="1730" height="1496" alt="image" src="https://github.com/user-attachments/assets/d2e77636-7dd2-472b-a6f0-e5288e219be6" />
+
 
 Le modèle conceptuel de données a été réalisé à l'aide du logiciel Looping, en respectant les règles de gestion définies dans le cahier des charges.
 
